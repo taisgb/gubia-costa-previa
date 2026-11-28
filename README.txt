@@ -1,0 +1,3 @@
+PRÉVIA DRA. GÚBIA COSTA
+Abra index.html. HTML/CSS/JS sem dependências externas. Modelo autoral inspirado na direção Estética V2, sem acesso ao código original.
+O ZIP exclui os casos clínicos; a versão HTML privada inclui os comparativos para revisão. Não publique imagens de pacientes sem autorização específica. Retratos foram reconstruídos por IA: confirmar fidelidade e autorização ou substituir pelos originais. Confirmar CRO, endereço, agendamento, credenciais e registro antes de publicação. Linktree informado na bio, destino não verificado. Noindex ativo. Após aprovação e domínio definitivo, retirar noindex, definir canonical, sitemap e revisar schema.
